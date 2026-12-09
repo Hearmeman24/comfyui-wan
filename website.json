@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 1,
+  "sets": [
+    {
+      "folder": "Wan 2.2",
+      "label": "Wan 2.2",
+      "description": "Text-to-video, image-to-video, still images and SVI 4-pass extension."
+    },
+    {
+      "folder": "Wan 2.1",
+      "label": "Wan 2.1",
+      "description": "Text-to-video and image-to-video with frame interpolation."
+    },
+    {
+      "folder": "Wan Animate",
+      "label": "Wan Animate",
+      "description": "Character animation from a reference image and driving video."
+    },
+    {
+      "folder": "SCAIL-2",
+      "label": "SCAIL-2",
+      "description": "A separate reference-and-video animation graph."
+    }
+  ],
+  "environment": {
+    "download_wan21": {
+      "description": "Wan 2.1 text-to-video and image-to-video models and workflows. Change to true to include them."
+    },
+    "download_wan22": {
+      "description": "Wan 2.2 models and four workflows: text-to-video, image-to-video, still images and SVI extension. Change to true to include them."
+    },
+    "download_wan_animate": {
+      "description": "Wan Animate motion and expression transfer models and workflow. Change to true to include them."
+    },
+    "DOWNLOAD_SCAIL2": {
+      "description": "SCAIL-2 models and workflow. Change to true to include them. Keep the variable name uppercase."
+    }
+  },
+  "extraEnvironment": [
+    {
+      "title": "CivitAI downloads",
+      "variables": [
+        {
+          "name": "CIVITAI_TOKEN",
+          "defaultValue": "empty",
+          "description": "Your CivitAI API token. Add it if you want to download your own LoRAs or checkpoints."
+        },
+        {
+          "name": "CIVITAI_LORAS",
+          "defaultValue": "empty",
+          "description": "Comma-separated LoRA model-version IDs to download into models/loras. Replace any replace_with_ids placeholder with your IDs."
+        },
+        {
+          "name": "CIVITAI_CHECKPOINTS",
+          "defaultValue": "empty",
+          "description": "Comma-separated checkpoint model-version IDs to download into models/checkpoints. Leave empty if you do not need any."
+        }
+      ]
+    },
+    {
+      "title": "Optional access",
+      "variables": [
+        {
+          "name": "HF_TOKEN",
+          "defaultValue": "empty",
+          "description": "Optional Hugging Face read token for authenticated model downloads."
+        }
+      ]
+    }
+  ]
+}
