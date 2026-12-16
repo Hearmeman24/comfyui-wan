@@ -4,6 +4,10 @@ Created by HearmemanAI. Something not working, or a question about a workflow? A
 help-and-support on [my Discord](https://discord.gg/ZVWVhT43GW). That is the only place I do
 support, and it is also where new releases are announced.
 
+For full workflow descriptions and required models, refer to the [Wan 2.2 RunPod template page](https://hearmemanai.com/runpod-templates/wan-2-2/) on
+hearmemanai.com. Direct links to every workflow are under
+[Workflows on hearmemanai.com](#workflows-on-hearmemanaicom) below.
+
 ## Before you deploy
 
 Set all of this on the template before you click Deploy, not after.
@@ -41,6 +45,30 @@ Turn on as many download flags as you want. A model that two of them share is on
 Only the workflows belonging to the flags you enabled are installed, so the menu shows you what your
 models can actually run.
 
+## Workflows on hearmemanai.com
+
+Each workflow has its own page on hearmemanai.com with a preview, recommended settings and the models it needs.
+
+**Wan 2.2**
+
+- [Wan 2.2 text to image](https://hearmemanai.com/comfyui-workflows/wan-2-2-text-to-image/)
+- [Wan 2.2 SVI four-pass V3](https://hearmemanai.com/comfyui-workflows/wan-svi-four-pass-v3/)
+- [Wan 2.2 image to video](https://hearmemanai.com/comfyui-workflows/wan-2-2-image-to-video/)
+- [Wan 2.2 text to video](https://hearmemanai.com/comfyui-workflows/wan-2-2-text-to-video/)
+
+**Wan 2.1**
+
+- [Wan 2.1 image to video · 60 FPS](https://hearmemanai.com/comfyui-workflows/wan-2-1-image-to-video-60fps/)
+- [Wan 2.1 text to video · 60 FPS](https://hearmemanai.com/comfyui-workflows/wan-2-1-text-to-video-60fps/)
+
+**Wan Animate**
+
+- [Wan Animate](https://hearmemanai.com/comfyui-workflows/wan-animate-character-animation/)
+
+**SCAIL-2**
+
+- [SCAIL 2 character animation](https://hearmemanai.com/comfyui-workflows/wan-scail-2-motion-transfer/)
+
 ## Once it is up
 
 Click Connect, then open port 8188 for ComfyUI or port 8888 for JupyterLab. The boot log is at
@@ -52,3 +80,5 @@ three notes into the top of that same list on first boot: Welcome, Adding Models
 Troubleshooting.
 
 [My other templates](https://docs.google.com/spreadsheets/d/1NfbfZLzE9GIAD5B_y6xjK1IdW95c14oS1JuIG9QihL8/edit)
+
+[All HearmemanAI RunPod templates](https://hearmemanai.com/runpod-templates/)
